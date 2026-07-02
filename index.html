@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doplň bílé místo – VITAKARTA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kontejner">
+  <h1>Doplň bílé místo</h1>
+  <p class="podnadpis">Otestuj své znalosti manuálu aplikace VITAKARTA</p>
+
+  <div id="vety" class="vety"></div>
+
+  <div class="banka-nadpis">Nabídka slov</div>
+  <p class="napoveda-ovladani">Klikni na slovo a pak na místo, kam patří. Slovo z místa vrátíš zpět kliknutím na něj. Slova jde i přetáhnout myší.</p>
+  <div id="banka" class="banka"></div>
+
+  <div class="tlacitka">
+    <button id="btn-vyhodnotit" class="btn btn-primarni">Vyhodnotit</button>
+    <button id="btn-znovu" class="btn btn-sekundarni" hidden>Hrát znovu</button>
+  </div>
+
+  <p id="zprava" class="zprava"></p>
+
+  <div id="vysledek" class="vysledek" hidden>
+    <div id="hvezdy" class="hvezdy"></div>
+    <p id="hodnoceni-text" class="hodnoceni-text"></p>
+    <div id="pohar" class="pohar" hidden>
+      <div class="pohar-emoji">🏆</div>
+      <div class="pohar-text">Perfektní výsledek! Máš to celé správně.</div>
+    </div>
+  </div>
+</div>
+<script src="otazky.js"></script>
+<script src="hra.js"></script>
+</body>
+</html>

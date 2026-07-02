@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 60px;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #eafaf3 0%, #f5f9ff 100%);
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+}
+
+.kontejner {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px 28px;
+  box-shadow: 0 10px 30px rgba(15, 118, 110, 0.12);
+}
+
+h1 {
+  margin: 0 0 4px;
+  text-align: center;
+  color: #0f766e;
+  font-size: 28px;
+}
+
+.podnadpis {
+  text-align: center;
+  margin: 0 0 28px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.vety {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.veta {
+  margin: 0;
+  padding: 14px 16px;
+  background: #f9fafb;
+  border-radius: 12px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.mezera {
+  display: inline-block;
+  min-width: 110px;
+  padding: 2px 10px;
+  margin: 0 2px;
+  border-bottom: 3px dashed #93c5fd;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  color: #1d4ed8;
+  cursor: pointer;
+  background: #eff6ff;
+}
+
+.mezera.vyplnena {
+  border-bottom-style: solid;
+  background: #dbeafe;
+}
+
+.mezera.spravne {
+  border-color: #16a34a;
+  background: #dcfce7;
+  color: #15803d;
+  cursor: default;
+}
+
+.mezera.spatne {
+  border-color: #dc2626;
+  background: #fee2e2;
+  color: #b91c1c;
+  cursor: default;
+}
+
+.napoveda-spravne {
+  font-size: 13px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.banka-nadpis {
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.napoveda-ovladani {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.banka {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 46px;
+  padding: 14px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.slovo {
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 2px solid #d1d5db;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.slovo:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.slovo.vybrane {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+  transform: scale(1.05);
+}
+
+.tlacitka {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-primarni {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.btn-primarni:hover {
+  background: #0d5f58;
+}
+
+.btn-sekundarni {
+  background: #f59e0b;
+  color: #ffffff;
+}
+
+.btn-sekundarni:hover {
+  background: #d98708;
+}
+
+.zprava {
+  text-align: center;
+  color: #b91c1c;
+  font-weight: 600;
+  min-height: 20px;
+}
+
+.vysledek {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.hvezdy {
+  font-size: 40px;
+  color: #d1d5db;
+  letter-spacing: 4px;
+}
+
+.hvezda.plna {
+  color: #f59e0b;
+}
+
+.hodnoceni-text {
+  margin: 8px 0 0;
+  font-weight: 700;
+  color: #374151;
+}
+
+.pohar {
+  margin-top: 18px;
+  animation: objevit 0.4s ease-out;
+}
+
+.pohar-emoji {
+  font-size: 64px;
+}
+
+.pohar-text {
+  font-weight: 700;
+  color: #b45309;
+  font-size: 17px;
+}
+
+@keyframes objevit {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
